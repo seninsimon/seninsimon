@@ -1,124 +1,96 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=500&color=2E9EFF&center=true&vCenter=true&width=600&lines=Hi+there+👋,+I'm+Senin+C+Simon;MERN+Stack+Developer;Full-Stack+Enthusiast;Problem+Solver;Building+Scalable+Apps" />
+# Senin C Simon
 
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Light%20Skin%20Tone.png" width="120"/>
+**Full-Stack Software Engineer • Systems Architecture • DevOps & AI Automation**
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=seninsimon&style=for-the-badge&color=2E9EFF"/>
-<img src="https://img.shields.io/github/followers/seninsimon?style=for-the-badge&logo=github&color=2E9EFF"/>
-<img src="https://img.shields.io/github/stars/seninsimon?style=for-the-badge&logo=github&color=2E9EFF"/>
+<p>
+  <a href="https://github.com/seninsimon">
+    <img src="https://komarev.com/ghpvc/?username=seninsimon&style=flat-square&color=2E9EFF" alt="Profile Views"/>
+  </a>
+  <a href="https://github.com/seninsimon?tab=followers">
+    <img src="https://img.shields.io/github/followers/seninsimon?style=flat-square&logo=github&color=2E9EFF" alt="Followers"/>
+  </a>
+  <a href="https://github.com/seninsimon">
+    <img src="https://img.shields.io/github/stars/seninsimon?style=flat-square&logo=github&color=2E9EFF" alt="Stars"/>
+  </a>
+</p>
 
 </div>
 
 ---
 
-##  Professional Summary
+## About Me
 
-Dynamic and detail-oriented **MERN Stack Developer** with hands-on experience building scalable, high-performance web applications. Focused on clean code, performance, and seamless user experience.
+Full-Stack Software Engineer focused on designing, architecting, and shipping scalable production systems. My work spans from **technical planning and system architecture** to **full-stack application development, containerized deployments, and AI-assisted engineering workflows**.
+
+- **Architecture & Planning:** Drafting technical specifications, designing clean/modular architectures, and structuring maintainable codebases.
+- **Full-Stack Engineering:** Building high-performance web applications with **TypeScript, React, Next.js, Go, Python, and Node.js**.
+- **DevOps & Automation:** Containerizing production workloads with **Docker**, managing CI/CD pipelines, and writing **Python/Bash scripts** to automate repetitive infrastructure and operational tasks.
+- **AI-Oriented Development:** Integrating LLMs into applications and leveraging AI tooling to accelerate prototyping, code quality, and workflow automation.
 
 ---
 
-##  Tech Stack
+## Tech Stack
 
-### Languages & Databases
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+### Languages
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 ### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Query](https://img.shields.io/badge/React_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-000000?style=for-the-badge)
-![Mantine](https://img.shields.io/badge/Mantine-339AF0?style=for-the-badge)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-593D88?style=flat-square&logo=redux&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![Mantine](https://img.shields.io/badge/Mantine-339AF0?style=flat-square&logo=mantine&logoColor=white)
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+### Backend & APIs
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
----
+### Databases & Storage
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img 
-  src="https://github-readme-streak-stats-eight.vercel.app/?user=seninsimon&theme=github-dark&hide_border=true&ring=2E9EFF&fire=2E9EFF&currStreakLabel=2E9EFF" 
-  alt="GitHub Streak"
-/>
-
-
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=seninsimon&theme=react-dark&hide_border=true&color=2E9EFF&line=2E9EFF&point=FFFFFF"/>
-</div>
+### DevOps, Cloud & Automation
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center" style="margin-top: 10px; margin-bottom: 20px;">
-
-<img 
-  src="https://github-profile-trophy.screw-hand.vercel.app/?username=seninsimon&theme=onedark&no-frame=true&margin-w=15&margin-h=15" 
-  alt="GitHub Trophies"
-/>
-
-</div>
-
-## 📊 Contribution Summary
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=seninsimon&theme=github_dark"/>
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=seninsimon&theme=github_dark" width="45%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=seninsimon&theme=github_dark" width="45%"/>
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=seninsimon&theme=github_dark&utcOffset=5.5" width="45%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=seninsimon&theme=github_dark" width="45%"/>
-
-</div>
-
----
-
-## 🎯 Current Focus
+## Engineering Focus
 
 ```mermaid
-%%{init: {'theme': 'default'}}%%
+%%{init: {'theme': 'dark'}}%%
 mindmap
-  root((Current Focus))
-    Building Production Apps
-      Frontend
-        React + Node.js
-        TypeScript
-      Backend
-        .NET
-        C#
-        Go
-    Advanced Patterns
-      State Management
-      TanStack Query
-    DevOps
-      Docker
-      AWS
-    Architecture
+  root((Engineering Focus))
+    Architecture & Planning
+      System Design
       Clean Architecture
-      Repository Pattern
+      Technical Specs
+    Full-Stack & Backend
+      Go & Python
+      Next.js & React
+      TypeScript
+    DevOps & Automation
+      Docker & Containers
+      CI/CD Pipelines
+      Scripting & Linux
+    AI-Oriented Dev
+      LLM Integrations
+      Workflow Automation
+      AI-Assisted Engineering

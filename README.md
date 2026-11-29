@@ -13,9 +13,9 @@
   <a href="mailto:your.email@example.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://your-portfolio.com">
+  <!-- <a href="https://your-portfolio.com">
     <img src="https://img.shields.io/badge/Portfolio-2E9EFF?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
+  </a> -->
   <a href="https://github.com/seninsimon?tab=followers">
     <img src="https://img.shields.io/github/followers/seninsimon?style=flat-square&logo=github&color=181717" alt="Followers"/>
   </a>
